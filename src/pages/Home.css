@@ -1,0 +1,424 @@
+
+/* General */
+.home-page {
+  background: #fff;
+  color: #20243a;
+}
+
+.home-page a {
+  text-decoration: none;
+}
+
+/* Hero */
+.home-hero {
+  background: linear-gradient(120deg, #f0edff, #fdf2f8);
+  padding: 75px 0;
+  overflow: hidden;
+}
+
+.hero-tag,
+.section-subtitle {
+  display: inline-block;
+  color: #7654d8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 22px;
+  color: #24213d;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #7654d8;
+}
+
+.hero-content > p {
+  color: #69677a;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.hero-primary-btn {
+  background: #7654d8;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.hero-primary-btn:hover {
+  background: #5c3bb9;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.hero-secondary-btn {
+  border: 1px solid #7654d8;
+  color: #7654d8;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.hero-secondary-btn:hover {
+  background: #7654d8;
+  color: white;
+}
+
+.hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.hero-features div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #55516d;
+}
+
+.hero-features i {
+  color: #7654d8;
+  font-size: 18px;
+}
+
+.hero-image-column {
+  padding: 20px;
+}
+
+.hero-image-wrapper {
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(60, 45, 100, 0.15);
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: 20px;
+  left: -20px;
+  background: white;
+  padding: 17px 22px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+}
+
+.hero-floating-card > i {
+  font-size: 30px;
+  color: #7654d8;
+}
+
+.hero-floating-card strong,
+.hero-floating-card small {
+  display: block;
+}
+
+.hero-floating-card small {
+  color: #888;
+  margin-top: 4px;
+}
+
+/* Benefits */
+.benefits-section {
+  padding-top: 35px;
+}
+
+.benefit-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 20px 12px;
+  border: 1px solid #eeeaf7;
+  border-radius: 12px;
+  height: 100%;
+  transition: .3s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,.06);
+}
+
+.benefit-card > i {
+  font-size: 27px;
+  color: #7654d8;
+}
+
+.benefit-card h6 {
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.benefit-card small {
+  color: #888;
+  font-size: 11px;
+}
+
+/* Common sections */
+.home-section {
+  padding-top: 75px;
+  padding-bottom: 35px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.why-section h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.section-heading p,
+.why-section > div > p {
+  color: #888;
+  margin-bottom: 0;
+}
+
+.section-link {
+  color: #7654d8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.section-link:hover {
+  color: #4f2cae;
+}
+
+/* Category cards */
+.category-card {
+  display: block;
+  height: 100%;
+  padding: 25px 18px;
+  border-radius: 15px;
+  background: var(--category-color);
+  color: #29263b;
+  transition: .3s;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.08);
+  color: #7654d8;
+}
+
+.category-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.8);
+  margin-bottom: 18px;
+}
+
+.category-icon i {
+  font-size: 30px;
+  color: #7654d8;
+}
+
+.category-card h5 {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.category-card p {
+  color: #777;
+  font-size: 12px;
+  min-height: 36px;
+}
+
+.category-explore {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Featured products */
+.featured-section {
+  background: #faf9fd;
+  padding-bottom: 40px;
+}
+
+.featured-section .home-section {
+  padding-bottom: 35px;
+}
+
+/* Promotion */
+.promotion-section {
+  padding-top: 70px;
+}
+
+.promotion-banner {
+  background: linear-gradient(120deg, #7654d8, #a17be9);
+  color: white;
+  padding: 45px 50px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.promotion-banner span {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.promotion-banner h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 13px 0;
+}
+
+.promotion-banner p {
+  color: #eee7ff;
+  max-width: 550px;
+}
+
+.promotion-btn {
+  background: white;
+  color: #7654d8;
+  padding: 12px 23px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.promotion-btn:hover {
+  background: #eee8ff;
+  color: #5c3bb9;
+}
+
+.promotion-icon {
+  font-size: 130px;
+  opacity: .25;
+  padding-right: 30px;
+}
+
+/* Why ShopEase */
+.why-section {
+  padding-bottom: 80px;
+}
+
+.why-card {
+  text-align: center;
+  padding: 30px 25px;
+  height: 100%;
+  border: 1px solid #eeeaf7;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.07);
+}
+
+.why-card i {
+  font-size: 38px;
+  color: #7654d8;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.why-card h5 {
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .home-hero {
+    padding: 50px 0;
+  }
+
+  .hero-image {
+    height: 320px;
+  }
+
+  .hero-floating-card {
+    left: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .home-hero {
+    padding: 40px 0;
+  }
+
+  .hero-image {
+    height: 250px;
+  }
+
+  .hero-content h1 {
+    font-size: 39px;
+  }
+
+  .hero-features {
+    gap: 12px;
+  }
+
+  .section-heading h2,
+  .why-section h2 {
+    font-size: 23px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+  }
+
+  .category-card {
+    padding: 18px 12px;
+  }
+
+  .promotion-banner {
+    padding: 30px 22px;
+  }
+
+  .promotion-banner h2 {
+    font-size: 25px;
+  }
+
+  .promotion-icon {
+    display: none;
+  }
+}

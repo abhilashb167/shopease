@@ -1,0 +1,157 @@
+
+.order-success-page {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+.success-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.success-icon {
+  width: 85px;
+  height: 85px;
+  background: #d1e7dd;
+  color: #198754;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 45px;
+}
+
+.success-header h2 {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.success-header p {
+  color: #777;
+}
+
+.order-number {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #f0f4ff;
+  border-radius: 8px;
+  margin-top: 12px;
+  color: #0d6efd;
+}
+
+.order-info-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.order-info-card h4 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.order-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.order-info-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.order-info-grid small {
+  color: #777;
+}
+
+.order-info-grid strong {
+  overflow-wrap: anywhere;
+}
+
+.customer-details p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.success-product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.success-product:last-child {
+  border-bottom: none;
+}
+
+.success-product img {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.success-product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.success-product-info strong {
+  overflow-wrap: anywhere;
+}
+
+.success-product-info small {
+  color: #777;
+}
+
+.success-product-info span {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.summary-total strong {
+  color: #0d6efd;
+}
+
+.success-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+@media (max-width: 576px) {
+  .order-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .success-actions {
+    flex-direction: column;
+  }
+
+  .success-actions .btn {
+    width: 100%;
+  }
+
+  .order-info-card {
+    padding: 18px;
+  }
+}
